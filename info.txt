@@ -1,0 +1,10 @@
+Case No:03160426
+
+Database Requirements: 
+Table name: bangla column names: int id String name
+Table name: family column names: int id String name long phone
+
+JBoss Requirements: 
+Datasource name: java:jboss/PGDS
+
+
